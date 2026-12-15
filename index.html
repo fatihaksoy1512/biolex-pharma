@@ -13,7 +13,7 @@
 <link rel="icon" type="image/svg+xml" href="biolex-pharma-plaque.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
   :root{
     --navy:#0E2A3B;
@@ -25,7 +25,6 @@
     --max:1080px;
     --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
     --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
-    --arabic:'IBM Plex Sans Arabic','Noto Naskh Arabic',Tahoma,sans-serif;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -51,11 +50,6 @@
   .nav{display:flex;align-items:center;gap:24px}
   .nav a{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
   .nav a:hover{color:var(--navy);text-decoration:none}
-  .lang{
-    font-size:13px;letter-spacing:.02em;color:var(--navy);
-    border:1px solid var(--line);border-radius:999px;padding:7px 14px;line-height:1;
-  }
-  .lang:hover{text-decoration:none;border-color:var(--navy)}
 
   /* Hero */
   .hero{padding:84px 0 92px}
@@ -123,23 +117,6 @@
   .contact-link:hover{text-decoration:none;border-color:var(--navy)}
   .contact-meta{font-size:14px;color:var(--muted);margin:14px 0 0}
 
-  /* Arabic */
-  .ar{direction:rtl;text-align:right;font-family:var(--arabic)}
-  .ar .section-head{flex-direction:row-reverse;justify-content:flex-end}
-  .ar .section-num{font-family:var(--sans)}
-  .ar h2{font-family:var(--arabic);font-weight:600;line-height:1.55;letter-spacing:0}
-  .ar .prose{color:#2B4655}
-  .ar .prose p{line-height:1.95;font-size:17px}
-  .ar .slot h3{font-weight:600}
-  .ar .place .country{font-family:var(--arabic);font-weight:600;line-height:1.5}
-  .ar .tag,.ar .contact-rows .k{font-family:var(--arabic);letter-spacing:0;text-transform:none;font-size:12px}
-  .ar .contact-rows li{flex-direction:row-reverse;justify-content:flex-start}
-  .ar .contact-label{font-family:var(--arabic);letter-spacing:0;text-transform:none;font-size:12px}
-  .ar .contact-link{font-family:var(--arabic);font-size:19px;line-height:1.7;border-bottom-width:1px}
-  .ar .contact-meta{font-family:var(--arabic);font-size:13.5px}
-  .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:var(--sans)}
-  .ar .lang-switch{margin-top:40px;font-size:14px}
-
   /* Footer */
   footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:13.5px}
   .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
@@ -152,15 +129,15 @@
     .plaque-panel img{max-width:220px}
     .grid3,.places{grid-template-columns:1fr}
     section{padding:56px 0;scroll-margin-top:76px}
-    .nav a:nth-child(2),.nav a:nth-child(3){display:none}
     .section-head{gap:12px}
   }
   @media (max-width:520px){
     body{font-size:16px}
     .eyebrow{font-size:11px;letter-spacing:.11em}
     .wrap{padding:0 20px}
-    .nav{display:none}
-    .header-inner{min-height:68px}
+    .header-inner{min-height:68px;gap:14px}
+    .nav{gap:14px}
+    .nav a{font-size:11px;letter-spacing:.03em}
     .brand img{width:100px}
     .lead{font-size:17px}
     .contact-panel{padding:24px 20px}
@@ -182,7 +159,6 @@
         <a href="#locations">Locations</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="lang" href="#ar" lang="ar" hreflang="ar">العربية</a>
     </div>
   </div>
 </header>
@@ -302,91 +278,6 @@
     </div>
   </section>
 
-  <section id="ar" class="ar" lang="ar" dir="rtl">
-    <div class="wrap">
-      <p class="eyebrow">النسخة العربية</p>
-      <div class="section-head">
-        <span class="section-num">01</span>
-        <h2>شركة أدوية في مصر وتركيا</h2>
-      </div>
-      <div class="prose">
-        <p><span class="ltr">Biolex Pharma</span> للصناعات الدوائية شركة تعمل في قطاع الأدوية، ولها نشاط في مصر وتركيا.</p>
-        <p>الشركة تحت ملكية واحدة منذ أكتوبر 2016.</p>
-      </div>
-
-      <!-- مخفي حتى تُزوّدنا الشركة بالتفاصيل. لإعادة إظهاره: احذف هذا التعليق وأعد ترقيم الأقسام التالية.
-      <div class="section-head" style="margin-top:56px">
-        <span class="section-num">02</span>
-        <h2>ما نقوم به</h2>
-      </div>
-      <div class="prose">
-        <p>تعمل <span class="ltr">Biolex Pharma</span> في قطاع الأدوية. ويجري الآن إعداد نطاق المنتجات والمجالات العلاجية والأسواق للنشر.</p>
-      </div>
-      <div class="grid3">
-        <div class="slot">
-          <h3>نطاق المنتجات</h3>
-          <p>لا توجد منتجات مدرجة حتى الآن.</p>
-          <span class="tag">يُضاف لاحقًا</span>
-        </div>
-        <div class="slot">
-          <h3>المجالات العلاجية</h3>
-          <p>تُحدَّدها الشركة لاحقًا.</p>
-          <span class="tag">يُضاف لاحقًا</span>
-        </div>
-        <div class="slot">
-          <h3>الأسواق</h3>
-          <p>مصر وتركيا مؤكدتان، والتفاصيل الأخرى تُضاف لاحقًا.</p>
-          <span class="tag">يُضاف لاحقًا</span>
-        </div>
-      </div>
-      -->
-
-      <div class="section-head" style="margin-top:56px">
-        <span class="section-num">02</span>
-        <h2>المواقع</h2>
-      </div>
-      <div class="prose">
-        <p>تعمل <span class="ltr">Biolex Pharma</span> في مصر وتركيا.</p>
-      </div>
-      <div class="places">
-        <div class="place">
-          <p class="country">مصر</p>
-          <!-- <p class="city">المدينة: تُضاف لاحقًا</p> -->
-        </div>
-        <div class="place">
-          <p class="country">تركيا</p>
-          <!-- <p class="city">المدينة: تُضاف لاحقًا</p> -->
-        </div>
-      </div>
-
-      <div class="section-head" style="margin-top:56px">
-        <span class="section-num">03</span>
-        <h2>التواصل</h2>
-      </div>
-      <div class="prose">
-        <p>التواصل مع <span class="ltr">Biolex Pharma</span> يتم عبر صفحة الشركة على لينكدإن.</p>
-      </div>
-      <div class="contact-card">
-        <span class="contact-label">لينكدإن</span>
-        <a class="contact-link" href="https://www.linkedin.com/company/biolex-pharma-for-pharmaceutical-industries/" rel="noopener">صفحة <span class="ltr">Biolex Pharma</span> على لينكدإن</a>
-        <p class="contact-meta">الصفحة الرسمية للشركة على linkedin.com</p>
-      </div>
-      <!-- لوحة بيانات التواصل المؤقتة، مخفية حتى تتوفر بيانات رسمية. لإعادة إظهارها: احذف هذا التعليق وبطاقة التواصل أعلاه.
-      <div class="contact-panel">
-        <span class="tag">حقول مؤقتة — تُستكمل لاحقًا</span>
-        <ul class="contact-rows">
-          <li><span class="k">البريد الإلكتروني</span><span class="v">يُضاف لاحقًا</span></li>
-          <li><span class="k">الهاتف</span><span class="v">يُضاف لاحقًا</span></li>
-          <li><span class="k">العنوان</span><span class="v">يُضاف لاحقًا</span></li>
-        </ul>
-        <p class="contact-note">هذه الحقول الثلاثة مؤقتة، وتُستكمل ببيانات التواصل الرسمية للشركة.</p>
-        <p class="contact-real"><a href="https://www.linkedin.com/company/biolex-pharma-for-pharmaceutical-industries/" rel="noopener">صفحة <span class="ltr">Biolex Pharma</span> على لينكدإن</a></p>
-      </div>
-      -->
-
-      <p class="lang-switch"><a href="#top">English version ↑</a></p>
-    </div>
-  </section>
 </main>
 
 <footer>
