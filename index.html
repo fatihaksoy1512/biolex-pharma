@@ -116,6 +116,13 @@
   .contact-note{font-size:14px;color:var(--muted);margin:18px 0 0;max-width:52ch}
   .contact-real{margin:26px 0 0;font-size:15px}
 
+  /* Live contact card (LinkedIn) */
+  .contact-card{border:1px solid var(--line);border-radius:8px;padding:30px 32px;margin-top:30px;max-width:640px;background:#fff}
+  .contact-label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .contact-link{font-family:var(--serif);font-size:21px;line-height:1.35;color:var(--navy);border-bottom:1px solid rgba(14,42,59,.25);padding-bottom:2px;display:inline-block}
+  .contact-link:hover{text-decoration:none;border-color:var(--navy)}
+  .contact-meta{font-size:14px;color:var(--muted);margin:14px 0 0}
+
   /* Arabic */
   .ar{direction:rtl;text-align:right;font-family:var(--arabic)}
   .ar .section-head{flex-direction:row-reverse;justify-content:flex-end}
@@ -127,6 +134,9 @@
   .ar .place .country{font-family:var(--arabic);font-weight:600;line-height:1.5}
   .ar .tag,.ar .contact-rows .k{font-family:var(--arabic);letter-spacing:0;text-transform:none;font-size:12px}
   .ar .contact-rows li{flex-direction:row-reverse;justify-content:flex-start}
+  .ar .contact-label{font-family:var(--arabic);letter-spacing:0;text-transform:none;font-size:12px}
+  .ar .contact-link{font-family:var(--arabic);font-size:19px;line-height:1.7;border-bottom-width:1px}
+  .ar .contact-meta{font-family:var(--arabic);font-size:13.5px}
   .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:var(--sans)}
   .ar .lang-switch{margin-top:40px;font-size:14px}
 
@@ -154,6 +164,7 @@
     .brand img{width:100px}
     .lead{font-size:17px}
     .contact-panel{padding:24px 20px}
+    .contact-card{padding:24px 20px}
   }
 </style>
 </head>
@@ -168,7 +179,6 @@
     <div class="header-right">
       <nav class="nav" aria-label="Sections">
         <a href="#about">About</a>
-        <a href="#operations">What we do</a>
         <a href="#locations">Locations</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -210,6 +220,7 @@
     </div>
   </section>
 
+  <!-- Hidden until Biolex supplies details. To restore: delete this comment wrapper and renumber the sections below.
   <section id="operations">
     <div class="wrap">
       <div class="section-head">
@@ -238,24 +249,25 @@
       </div>
     </div>
   </section>
+  -->
 
   <section id="locations">
     <div class="wrap">
       <div class="section-head">
-        <span class="section-num">03</span>
+        <span class="section-num">02</span>
         <h2>Locations</h2>
       </div>
       <div class="prose">
-        <p>Biolex Pharma operates in two countries.</p>
+        <p>Biolex Pharma operates in Egypt and Turkey.</p>
       </div>
       <div class="places">
         <div class="place">
           <p class="country">Egypt</p>
-          <p class="city">City to be added</p>
+          <!-- <p class="city">City to be added</p> -->
         </div>
         <div class="place">
           <p class="country">Turkey</p>
-          <p class="city">City to be added</p>
+          <!-- <p class="city">City to be added</p> -->
         </div>
       </div>
     </div>
@@ -264,12 +276,18 @@
   <section id="contact">
     <div class="wrap">
       <div class="section-head">
-        <span class="section-num">04</span>
+        <span class="section-num">03</span>
         <h2>Contact</h2>
       </div>
       <div class="prose">
-        <p>Business contact details are being added. Until they are published here, please reach the company through its LinkedIn page.</p>
+        <p>Contact with Biolex Pharma is handled through its LinkedIn company page.</p>
       </div>
+      <div class="contact-card">
+        <span class="contact-label">LinkedIn</span>
+        <a class="contact-link" href="https://www.linkedin.com/company/biolex-pharma-for-pharmaceutical-industries/" rel="noopener">Biolex Pharma For Pharmaceutical Industries</a>
+        <p class="contact-meta">Company page on linkedin.com</p>
+      </div>
+      <!-- Placeholder contact panel, hidden until he supplies a business email, phone and address. To restore: delete this comment wrapper and the contact card above.
       <div class="contact-panel">
         <span class="tag">Placeholder — to be completed</span>
         <ul class="contact-rows">
@@ -280,6 +298,7 @@
         <p class="contact-note">These three fields are placeholders for Biolex to fill with its real business email, phone number and address.</p>
         <p class="contact-real"><a href="https://www.linkedin.com/company/biolex-pharma-for-pharmaceutical-industries/" rel="noopener">Biolex Pharma For Pharmaceutical Industries on LinkedIn</a></p>
       </div>
+      -->
     </div>
   </section>
 
@@ -295,6 +314,7 @@
         <p>الشركة تحت ملكية واحدة منذ أكتوبر 2016.</p>
       </div>
 
+      <!-- مخفي حتى تُزوّدنا الشركة بالتفاصيل. لإعادة إظهاره: احذف هذا التعليق وأعد ترقيم الأقسام التالية.
       <div class="section-head" style="margin-top:56px">
         <span class="section-num">02</span>
         <h2>ما نقوم به</h2>
@@ -319,32 +339,39 @@
           <span class="tag">يُضاف لاحقًا</span>
         </div>
       </div>
+      -->
 
       <div class="section-head" style="margin-top:56px">
-        <span class="section-num">03</span>
+        <span class="section-num">02</span>
         <h2>المواقع</h2>
       </div>
       <div class="prose">
-        <p>تعمل <span class="ltr">Biolex Pharma</span> في بلدين.</p>
+        <p>تعمل <span class="ltr">Biolex Pharma</span> في مصر وتركيا.</p>
       </div>
       <div class="places">
         <div class="place">
           <p class="country">مصر</p>
-          <p class="city">المدينة: تُضاف لاحقًا</p>
+          <!-- <p class="city">المدينة: تُضاف لاحقًا</p> -->
         </div>
         <div class="place">
           <p class="country">تركيا</p>
-          <p class="city">المدينة: تُضاف لاحقًا</p>
+          <!-- <p class="city">المدينة: تُضاف لاحقًا</p> -->
         </div>
       </div>
 
       <div class="section-head" style="margin-top:56px">
-        <span class="section-num">04</span>
+        <span class="section-num">03</span>
         <h2>التواصل</h2>
       </div>
       <div class="prose">
-        <p>بيانات التواصل الرسمية قيد الإضافة. وإلى حين نشرها هنا، يمكن التواصل مع الشركة عبر صفحتها على لينكدإن.</p>
+        <p>التواصل مع <span class="ltr">Biolex Pharma</span> يتم عبر صفحة الشركة على لينكدإن.</p>
       </div>
+      <div class="contact-card">
+        <span class="contact-label">لينكدإن</span>
+        <a class="contact-link" href="https://www.linkedin.com/company/biolex-pharma-for-pharmaceutical-industries/" rel="noopener">صفحة <span class="ltr">Biolex Pharma</span> على لينكدإن</a>
+        <p class="contact-meta">الصفحة الرسمية للشركة على linkedin.com</p>
+      </div>
+      <!-- لوحة بيانات التواصل المؤقتة، مخفية حتى تتوفر بيانات رسمية. لإعادة إظهارها: احذف هذا التعليق وبطاقة التواصل أعلاه.
       <div class="contact-panel">
         <span class="tag">حقول مؤقتة — تُستكمل لاحقًا</span>
         <ul class="contact-rows">
@@ -355,6 +382,7 @@
         <p class="contact-note">هذه الحقول الثلاثة مؤقتة، وتُستكمل ببيانات التواصل الرسمية للشركة.</p>
         <p class="contact-real"><a href="https://www.linkedin.com/company/biolex-pharma-for-pharmaceutical-industries/" rel="noopener">صفحة <span class="ltr">Biolex Pharma</span> على لينكدإن</a></p>
       </div>
+      -->
 
       <p class="lang-switch"><a href="#top">English version ↑</a></p>
     </div>
